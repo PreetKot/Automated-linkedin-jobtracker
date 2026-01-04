@@ -79,14 +79,6 @@ The workflow extracts and structures the following information:
 
 ## 🎯 How It Works
 
-```mermaid
-graph LR
-    A[Schedule Trigger<br/>Daily at 10 AM] --> B[RSS Feed Reader<br/>LinkedIn Jobs]
-    B --> C[AI Analysis<br/>Google Gemini]
-    C --> D[Extract Skills &<br/>Generate Cover Letter]
-    D --> E[Update<br/>Google Sheets]
-```
-
 1. The workflow triggers automatically at the scheduled time
 2. Fetches new job postings from the LinkedIn RSS feed
 3. Sends job data to Google Gemini for AI analysis
@@ -131,18 +123,12 @@ Contributions are welcome! Feel free to:
 - Suggest new features
 - Submit pull requests
 
-## 📝 License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ## 👤 Author
 
 **PreetKot**
 - GitHub: [@PreetKot](https://github.com/PreetKot)
 
-## ⭐ Support
-
-If you find this project helpful, please consider giving it a star on GitHub!
 
 ## 🔗 Related Resources
 
@@ -152,5 +138,4 @@ If you find this project helpful, please consider giving it a star on GitHub!
 - [Google Sheets API](https://developers.google.com/sheets/api)
 
 ---
-
 **Note**: Make sure to keep your API keys and credentials secure. Never commit them to version control.
